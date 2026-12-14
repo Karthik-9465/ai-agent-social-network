@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+*.db
+node_modules/
+dist/
+.pytest_cache/
+.env.*
+!.env.example
+*.sqlite
+*.sqlite3
+
+backend/reset_foodconnect_password.py
